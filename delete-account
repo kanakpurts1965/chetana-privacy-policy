@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#12345a">
+
+    <title>Account Deletion - Chetana Charitable Trust</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px 15px;
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+            color: #26364a;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 35px auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .header {
+            text-align: center;
+            padding-bottom: 22px;
+            border-bottom: 2px solid #e5edf7;
+        }
+
+        .logo {
+            width: 95px;
+            height: 95px;
+            object-fit: contain;
+            border-radius: 18px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #12345a;
+            margin: 5px 0;
+            font-size: 27px;
+        }
+
+        .subtitle {
+            color: #4285bd;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #12345a;
+            font-size: 19px;
+            margin-top: 28px;
+        }
+
+        .notice {
+            background: #eaf5ff;
+            border-left: 4px solid #2588d8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 22px;
+        }
+
+        .warning {
+            background: #fff5e8;
+            border-left: 4px solid #e99a32;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        .contact {
+            display: block;
+            text-align: center;
+            background: #12345a;
+            color: white;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .contact:hover {
+            background: #1d568c;
+        }
+
+        footer {
+            text-align: center;
+            color: #7b8795;
+            font-size: 13px;
+            margin-top: 35px;
+            border-top: 1px solid #e5edf7;
+            padding-top: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .container {
+                padding: 22px;
+                margin: 10px auto;
+            }
+
+            h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <!-- Optional: Add your Trust logo URL -->
+        <h1>CHETANA</h1>
+        <h1>CHARITABLE TRUST</h1>
+        <div class="subtitle">
+            Account Deletion Request
+        </div>
+    </div>
+
+    <div class="notice">
+        This page explains how members and administrators
+        can request deletion of their accounts and associated
+        personal information from the Chetana Charitable
+        Trust Management System.
+    </div>
+
+    <h2>1. How to Request Account Deletion</h2>
+
+    <p>
+        To request deletion of your account, contact the
+        Chetana Charitable Trust administrator through
+        the official contact channel.
+    </p>
+
+    <ol>
+        <li>Provide your registered name.</li>
+        <li>Provide your Member ID, if applicable.</li>
+        <li>Clearly mention that you want your account deleted.</li>
+        <li>Complete the identity verification process.</li>
+    </ol>
+
+    <p>
+        Never share your password or other sensitive
+        login credentials.
+    </p>
+
+    <h2>2. What Data Will Be Deleted?</h2>
+
+    <p>
+        After verification and approval, the Trust will
+        delete eligible account information, such as:
+    </p>
+
+    <ul>
+        <li>Account login information.</li>
+        <li>Personal profile information, where applicable.</li>
+        <li>Other personal information that is no longer required.</li>
+    </ul>
+
+    <h2>3. Data That May Be Retained</h2>
+
+    <div class="warning">
+        Donation history, financial transactions, accounting
+        records and other information required for legal,
+        regulatory or legitimate organizational purposes
+        may be retained as necessary.
+    </div>
+
+    <h2>4. Deletion Processing</h2>
+
+    <p>
+        All requests will be reviewed after identity
+        verification. The Trust will process approved
+        requests according to its applicable procedures
+        and legal obligations.
+    </p>
+
+    <h2>5. Contact Information</h2>
+
+    <p>
+        For account deletion requests, please contact
+        the Chetana Charitable Trust administrator.
+    </p>
+
+    <p>
+        <strong>Organization:</strong>
+        Chetana Charitable Trust
+    </p>
+
+    <p>
+        <strong>Address:</strong>
+        Purba Radhanagar, Chol, Khanakul,
+        Hooghly - 712401, West Bengal, India.
+    </p>
+
+    <!-- Replace this email with the Trust's official email -->
+    <a class="contact"
+       href="mailto:YOUR_OFFICIAL_EMAIL@example.com?subject=Account%20Deletion%20Request">
+        Contact Administrator
+    </a>
+
+    <footer>
+        © 2026 Chetana Charitable Trust.
+        All Rights Reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
